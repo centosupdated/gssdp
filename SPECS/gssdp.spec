@@ -1,6 +1,6 @@
 Name:          gssdp
-Version:       1.0.2
-Release:       6%{?dist}
+Version:       1.0.5
+Release:       1%{?dist}
 Summary:       Resource discovery and announcement over SSDP
 
 License:       LGPLv2+
@@ -96,6 +96,12 @@ make check %{?_smp_mflags} V=1
 %{_datadir}/gtk-doc/html/%{name}
 
 %changelog
+* Wed Sep 30 2020 Bastien Nocera <bnocera@redhat.com> - 1.0.5-1
++ gssdp-1.0.5-1
+- Update to 1.0.5
+- Fix SUBSCRIBE misbehaviour
+- Resolves: #1861928
+
 * Tue Sep 25 2018 Bastien Nocera <bnocera@redhat.com> - 1.0.2-6
 + gssdp-1.0.2-6
 - Don't use -O0 optimisation, it disables ASLR
